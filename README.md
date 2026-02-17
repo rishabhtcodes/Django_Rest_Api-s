@@ -13,6 +13,8 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+Set `DJANGO_SECRET_KEY` in your environment before running the server.
+
 If you are running an individual assignment without a shared requirements file,
 install Django and djangorestframework in that assignment folder.
 
